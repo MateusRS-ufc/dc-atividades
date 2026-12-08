@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section>
+            <h1>Cadastro</h1>
+            <form id="form-cadastro" class="form">
+                <span id="erro"></span>
+                <div class="form-campo">
+                    <label for="iptEmail">Email:</label>
+                    <input type="email" id="iptEmailCadastro" name="email">
+                </div>
+                <div class="form-campo">
+                    <label for="iptSenha">Senha:</label>
+                    <input type="password" id="iptSenhaCadastro" name="senha">
+                </div>
+                <div class="form-campo">
+                    <label for="iptNome">Nome:</label>
+                    <input type="text" id="iptNome" name="nome">
+                </div>
+                <div class="form-campo">
+                    <label for="iptCPF">CPF:</label>
+                    <input type="text" id="iptCPF" name="cpf">
+                </div>
+                <button type="submit">Cadastrar</button>
+            </form>
+        </section>
+        <a href="login.html">Já tem conta? Entre aqui.</a>
+    </main>
+</body>
+<script src="cadastro.js"></script>
+</html>
