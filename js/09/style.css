@@ -12,7 +12,8 @@ main{
     gap: 30px;
     padding: 40px;
     
-    background-color: darkslategray
+    background-color: darkslategray;
+    height: 100vh
 }
 
 section{
@@ -47,6 +48,16 @@ h1{
     .form-campo{    
         display: flex;
         flex-direction: column;
+        /* align-items: center; */
+        color: white;
+        gap: 4px;
+
+        input{
+            padding: 5px 10px;
+        }
+    }
+    .form-campo-check{    
+        display: flex;
         /* align-items: center; */
         color: white;
         gap: 4px;

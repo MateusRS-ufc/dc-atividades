@@ -15,7 +15,7 @@ formCadastro.addEventListener("submit", e=>{
         
     const user = {
         email: formData.get("email"),
-        senha: formData.get("senha"),
+        senha: btoa(formData.get("senha")),
         nome: formData.get("nome"),
         cpf: formData.get("cpf")
     }

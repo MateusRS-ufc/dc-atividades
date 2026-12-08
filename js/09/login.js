@@ -22,9 +22,10 @@ formLogin.addEventListener("submit", e=>{
     }
 
     for (usuario of usuarios){
-        if (user.email == usuario.email && user.senha == usuario.senha){
-            const token = btoa(JSON.stringify({email: user.email, nome: user.nome}))
+        if (user.email == usuario.email && user.senha == atob(usuario.senha)){
+            const token = btoa(JSON.stringify({email: user.email, nome: usuario.nome}))
             localStorage.setItem("token", token)
+            localStorage.setItem("manter", formData.get("manter"))
             window.location.href = "index.html"
         }
     }
